@@ -7,3 +7,5 @@ Each employee can request a certificate that will last 3 months, over the course
 Eligible employees must have worked for the company for at least one year. Drop down menues for requests and time logs will only have eligible employees. 
 
 [See this imgur album for the UI](https://imgur.com/a/Vq0Q3Iv)
+
+[How this database was uploaded to GitHub](https://github.com/timabell/msaccess-vcs-integration)
